@@ -21,6 +21,7 @@
   "evaluateScriptOnDocumentStart": false,
   "files": [
     "app",
+    "icon.png",
     "README.md"
   ]
 }
