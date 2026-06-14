@@ -1,0 +1,26 @@
+{
+  "name": "Helio",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "TizenBrew wrapper for Helio — loads the hosted app and registers TV remote keys",
+  "packageType": "app",
+  "appName": "Helio",
+  "appPath": "app/index.html",
+  "keys": [
+    "Back",
+    "Return",
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackPrevious",
+    "MediaTrackNext"
+  ],
+  "evaluateScriptOnDocumentStart": false,
+  "files": [
+    "app",
+    "README.md"
+  ]
+}
